@@ -2,12 +2,9 @@
 
 ### From your first tool call to blockchain-connected AI agents.
 
-A hands-on, beginner-friendly starter kit for understanding
-how AI agents work under the hood.
+A hands-on, beginner-friendly starter kit for understanding how AI agents work under the hood.
 
-Build AI agents from scratch using Python, Gemini,
-Model Context Protocol (MCP), and real-world blockchain data
-from Stellar.
+Build AI agents from scratch using Python, Gemini, Model Context Protocol (MCP), and real-world blockchain data from Stellar.
 
 No agent orchestration frameworks required.
 
@@ -15,18 +12,12 @@ No agent orchestration frameworks required.
 
 ## About the Project
 
-Hello, Agents! is an educational project designed to help
-developers understand the fundamental building blocks of
-agentic AI systems.
+Hello, Agents! is an educational project designed to help developers understand the fundamental building blocks of agentic AI systems.
 
-Instead of hiding the implementation behind high-level
-frameworks, this project explores how language models,
-tools, external APIs, and specialized AI components
+Instead of hiding the implementation behind high-level frameworks, this project explores how language models, tools, external APIs, and specialized AI components
 work together.
 
-The project was developed as educational material for
-"Del prompt al bloque", a technical event exploring
-Artificial Intelligence and Stellar blockchain technology.
+The project was developed as educational material for "Del prompt al bloque", a technical event exploring Artificial Intelligence and Stellar blockchain technology.
 
 ## What You Will Learn
 
@@ -65,13 +56,10 @@ flowchart TD
 
 The system uses deterministic sequential orchestration.
 
-The Data Analyst Agent dynamically selects and executes
-tools through MCP. Its findings and original tool
-observations are then passed to a specialized Report
-Writer.
+The Data Analyst Agent dynamically selects and executes tools through MCP. Its findings and original tool
+observations are then passed to a specialized Report Writer.
 
-The Report Writer is a single-step LLM component without
-external tool access.
+The Report Writer is a single-step LLM component without external tool access.
 
 ## Learning Path
 
@@ -133,13 +121,12 @@ hello-agents/
 - A Google Gemini API key
 - Internet connection
 
-Node.js is optional and only required if you want to
-use MCP Inspector.
+Node.js is optional and only required if you want to use MCP Inspector.
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hello-agents.git
+git clone https://github.com/adylezz/hello-agents.git
 cd hello-agents
 ```
 
@@ -180,15 +167,13 @@ Get an API key from Google AI Studio:
 
 https://aistudio.google.com/
 
-Model availability, pricing and rate limits depend on
-your API project.
+Model availability, pricing and rate limits depend on your API project.
 
 Never commit your `.env` file.
 
 ## Module 01 — Tool Calling
 
-Start by understanding how tools are defined and
-executed using Python.
+Start by understanding how tools are defined and executed using Python.
 
 ```bash
 python 01_tool_calling/main.py
@@ -218,8 +203,7 @@ Example prompt:
 
 ## Module 02 — Model Context Protocol
 
-Explore how tools can be exposed through an MCP server
-and dynamically discovered by a client.
+Explore how tools can be exposed through an MCP server and dynamically discovered by a client.
 
 Run the MCP client:
 
@@ -252,8 +236,7 @@ python 02_mcp/test_stellar.py
 
 ### Optional: MCP Inspector
 
-Use MCP Inspector to explore and execute tools
-without involving an LLM.
+Use MCP Inspector to explore and execute tools without involving an LLM.
 
 Windows:
 
@@ -304,14 +287,11 @@ Prompt:
 > Calculate the total transaction fees in stroops
 > and generate a report based only on verified data.
 
-The agent retrieves public blockchain data, performs
-calculations and generates a structured report.
+The agent retrieves public blockchain data, performs calculations and generates a structured report.
 
-Results may change because the project queries live
-Stellar Mainnet data.
+Results may change because the project queries live Stellar Mainnet data.
 
-The example account is public and is not required
-to belong to the user.
+The example account is public and is not required to belong to the user.
 
 ## Security and Responsible AI
 
@@ -328,16 +308,13 @@ This project incorporates basic safeguards:
 
 No private keys are required.
 
-The project does not sign transactions, transfer funds,
-or execute financial operations.
+The project does not sign transactions, transfer funds, or execute financial operations.
 
-Public blockchain data is sent to the configured LLM
-provider for analysis.
+Public blockchain data is sent to the configured LLM provider for analysis.
 
 ## Limitations
 
-This is an educational prototype, not a production-ready
-financial or autonomous agent system.
+This is an educational prototype, not a production-ready financial or autonomous agent system.
 
 - LLM responses may contain unsupported interpretations.
 - Prompt instructions do not guarantee factual accuracy.
@@ -376,12 +353,8 @@ financial or autonomous agent system.
 ## Author
 
 **Adriana Ledezma**
-
-MBA in Artificial Intelligence & Big Data —
-University of São Paulo.
-
-Interested in Applied AI, Machine Learning,
-Data Analytics and Agentic Systems.
+MBA in Artificial Intelligence & Big Data — University of São Paulo.
+Applied AI, Machine Learning, Data Analytics and Agentic Systems.
 
 ## License
 
@@ -389,7 +362,6 @@ MIT License.
 
 ## Acknowledgments
 
-Created to make agentic AI more accessible through
-hands-on learning and practical experimentation.
+Created to make agentic AI more accessible through hands-on learning and practical experimentation.
 
 **Learn by building. Build to understand.**
